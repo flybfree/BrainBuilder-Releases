@@ -1,0 +1,50 @@
+BrainBuilder Studio End User License Agreement
+Copyright © 2026 flybfree. All rights reserved.
+
+1. Acceptance and scope
+
+By choosing "I accept", you agree to these terms for the version of BrainBuilder Studio supplied with this license. If you accept on behalf of an institution, you must have authority to do so. Choose "Decline and exit" if you disagree. This agreement covers the proprietary application and original teaching materials. Section 5 preserves separate rights in third-party components.
+
+2. Permitted use
+
+flybfree grants you a nonexclusive, worldwide, royalty-free license to install and use this version on any number of computers for personal, educational and academic research purposes. Schools, colleges and universities may use it across their institutions, including in courses charging tuition or fees.
+
+Commercial use, including paid training by independent instructors or commercial training providers, requires prior written permission from flybfree, except for the institutional teaching described above. Request permission through https://github.com/flybfree/BrainBuilder-Releases/issues. Issues are public. Do not post confidential information. A request alone does not grant permission.
+
+3. Sharing and teaching
+
+Anyone may redistribute the complete, unmodified release free of charge. Keep all files, documentation, copyright notices and license texts intact. Each recipient receives the same terms directly from flybfree.
+
+Educators may also copy, excerpt, adapt and share the original documentation and teaching materials for noncommercial instruction with attribution to BrainBuilder Studio and flybfree. This permission does not extend to modifying the software.
+
+4. Ownership and restrictions
+
+flybfree retains rights in the original application and materials. Except as permitted by mandatory law or third-party licenses, you may not modify, reverse engineer, decompile or disassemble the application or distribute modified copies.
+
+You retain your rights in your original datasets, trained networks, experiments and results, subject to third-party rights. flybfree claims no ownership of them. These terms govern your use of the software and do not impose a separate restriction on your outputs.
+
+5. Third-party rights
+
+Third-party software and datasets remain under their own terms. See DATASETS.md, INSTALL.txt, versions.txt and the licenses folder. Those terms prevail for the components they cover. Nothing here limits your rights under those licenses, including to modify, replace or relink LGPL libraries and reverse engineer the combined work to debug changes to those libraries.
+
+6. Privacy and intended use
+
+BrainBuilder processes your data locally. It does not perform telemetry, tracking, analytics or automatic data transmission. Acceptance is stored in local user settings. Files and recovery copies are unencrypted. You control what you share. External services you visit, including GitHub, have their own privacy policies.
+
+BrainBuilder is for education and experimentation. Predictions can be wrong. Do not rely on them for medical, financial, safety-critical or other high-risk decisions.
+
+7. Warranty and liability
+
+TO THE EXTENT PERMITTED BY LAW, THE SOFTWARE AND MATERIALS ARE PROVIDED AS IS, WITHOUT EXPRESS OR IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY OR NON-INFRINGEMENT.
+
+TO THE EXTENT PERMITTED BY LAW, FLYBFREE EXCLUDES LIABILITY FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS OR DATA. NO EXCLUSION OR LIMIT APPLIES TO PHYSICAL INJURY, INTENTIONAL OR GROSS FAULT OR ANY LIABILITY THAT CANNOT LAWFULLY BE LIMITED. MANDATORY CONSUMER RIGHTS REMAIN IN EFFECT.
+
+8. Duration and termination
+
+This license is perpetual for this version, subject to compliance. Future releases may have different terms. They do not change the terms of previously released versions.
+
+A serious breach, including unauthorized commercial distribution or deliberate redistribution of modified proprietary software, terminates this license immediately. For a minor breach, the license terminates only if you fail to correct it within 30 days after receiving written notice describing the breach. On termination, stop using and distributing the proprietary software under this license. Your rights in your work and independent third-party rights remain intact.
+
+9. Disputes
+
+Louisiana law governs this agreement. Before filing suit, both parties must attempt in good faith to resolve the dispute informally. Unresolved disputes must be brought in a state or federal court with jurisdiction in Louisiana. These provisions are subject to mandatory applicable law, including any nonwaivable rights regarding venue or remedies.
