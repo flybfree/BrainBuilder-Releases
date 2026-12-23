@@ -6,12 +6,13 @@ Build a neural network, watch it learn, and trace the math behind a prediction. 
 
 | Platform | Package | How to start |
 | --- | --- | --- |
+| Windows 11 · x86-64 | [Standalone EXE](https://github.com/flybfree/BrainBuilder-Releases/releases/download/v0.1.20/BrainBuilder-0.1.20-windows-x86_64.exe) | Run the downloaded file directly. |
 | Windows 11 · x86-64 | [Download Windows ZIP][windows] | Choose **Extract All**, then open `BrainBuilder.exe`. |
 | Ubuntu 24.04 LTS · x86-64 | [Download Linux tar.gz][linux] | Extract the archive, then run `./BrainBuilder` from the extracted folder. |
 
 **[Illustrated user manual (PDF)][manual]** · [Release notes and SHA-256 checksums][release] · [License](LICENSE.txt)
 
-Keep the extracted folder together. Both packages include the manual, guided lessons, and 15 sample datasets. This desktop preview is unsigned on Windows. Ubuntu testing used WSL2.
+For ZIP and tar.gz downloads, keep the extracted folder together. All three packages include the manual, guided lessons, and 15 sample datasets. This desktop preview is unsigned on Windows. Ubuntu testing used WSL2.
 
 ## Explore a network
 
